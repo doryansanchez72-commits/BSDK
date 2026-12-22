@@ -4,7 +4,7 @@
 [![Termux](https://img.shields.io/badge/env-Termux-green?style=flat-square)](https://shields.io)
 [![Estado](https://img.shields.io/badge/estado-vivo-orange?style=flat-square)](https://shields.io)
 
-Un `.bpp` entra, sale C, `cc` hace magia y ya tienes binario. :sparkles:
+Un `.bpp` entra, sale C, `cc` hace magia y ya tienes binario.
 
 ```mermaid
 graph LR
