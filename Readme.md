@@ -1,4 +1,4 @@
-# :rocket: bSDK
+# bSDK
 
 [![C](https://img.shields.io/badge/lang-C-blue?style=flat-square)](https://shields.io)
 [![Termux](https://img.shields.io/badge/env-Termux-green?style=flat-square)](https://shields.io)
